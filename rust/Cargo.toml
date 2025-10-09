@@ -1,0 +1,10 @@
+[package]
+name = "explode_int"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "explode_int"
+crate-type = ["cdylib"]
+
+[dependencies]
